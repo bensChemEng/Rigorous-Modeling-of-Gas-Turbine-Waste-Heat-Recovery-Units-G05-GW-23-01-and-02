@@ -10,6 +10,20 @@
   <em>Figure 1: G05-GW-23-01 and 02 Waste Heat Recovery Units from Booster Gas Compressors, schematic view (not to scale).</em>
 </p>
 
+## Contents
+
+- [Overview](#overview)
+- [Process Context](#process-context)
+- [Model Description](#model-description)
+  - [1 - Gas Side](#gas-side)
+  - [2 - Oil Side](#oil-side)
+  - [3 - Thermal Model](#thermal-model)
+- [Validation Against Vendor Design Data](#-Validation-Against-Vendor-Design-Data)
+- [Results](#results)
+- [Tools](#tools)
+- [Skills](#skills)
+- [Notes](#notes)
+
 ## Overview
 First-principles ε-NTU thermal model of a 16-row industrial Waste Heat Recovery Unit (WHRU). The unit uses the exhaust gases of the booster gas compressor turbines to heat TORADA TC 32 thermal oil, which feeds the convection section of the 480-FA-41-01 vertical cylindrical hot oil heating fired heater supplying the Acid Gas Removal Unit (AGRU) regenerator column reboilers.
 

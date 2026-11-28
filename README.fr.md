@@ -10,6 +10,20 @@
   <em>Figure 1 : Unités de récupération de chaleur fatale G05-GW-23-01 et 02 des compresseurs de gaz booster, vue schématique (non à l'échelle).</em>
 </p>
 
+## Contenu
+
+- [Aperçu](#aperçu)
+- [Contexte du procédé](#contexte-du-procédé)
+- [Description du modèle](#description-du-modèle)
+  - [1 - Côté gaz](#côté-gaz)
+  - [2 - Côté huile](#côté-huile)
+  - [3 - Modèle thermique](#modèle-thermique)
+- [Validation par rapport aux données de conception du fournisseur](#validation-par-rapport-aux-données-de-conception-du-fournisseur)
+- [Résultats](#résultats)
+- [Outils](#outils)
+- [Compétences](#compétences)
+- [Notes](#notes)
+
 ## Aperçu
 Modèle thermique ε-NTU fondé sur les principes physiques fondamentaux d'une unité industrielle de récupération de chaleur fatale (WHRU) à 16 rangées. L'unité utilise les gaz d'échappement des turbines des compresseurs de gaz booster pour chauffer l'huile caloporteuse TORADA TC 32, qui alimente la zone convective du four cylindrique vertical de chauffage d'huile caloporteuse 480-FA-41-01, lequel approvisionne les rebouilleurs de la colonne de régénération de l'unité de décarbonatation (AGRU).
 

@@ -46,7 +46,7 @@ The model combines Weierman/ESCOA serrated fin correlations on the gas side with
 ### Thermal Model
 - **ε-NTU method** applied row by row to the 16-row unit.
 - Overall Extended (Finned) Exchange Area calculated from the tube and fin geometry.
-- Total Thermal Duty, Oil Return Temperature and Overall Thermal Efficiency (η<sub>Th</sub>) predicted by the model.
+- Total Thermal Duty, Exhaust Gas Exit Temperature, Oil Return Temperature and Overall Thermal Efficiency (η<sub>Th</sub>) predicted by the model.
 - Two temperature profile cases compared: a **UA split** with row-specific UA, and a **linear temperature profile**.
 
 ## Validation Against Vendor Design Data

@@ -59,9 +59,9 @@ The model combines Weierman/ESCOA serrated fin correlations on the gas side with
 
 ## Gas Released and Oil Reieved Thermal Duties comparison Against Vendor Design Data
 ### Gas Side Released Thermal Duty was calculated using the equation:
-$$Q_{\text{gas}} = \dot{m}_{\text{gas}} \, C_{p,\text{gas}} \, \left(T_{\text{gas,In}} - T_{\text{gas,Out}}\right)$$
+$$Q_{\text{gas}} = \dot{m}_{\text{gas}} \times C_{p,\text{gas}} \times \left(T_{\text{gas,In}} - T_{\text{gas,Out}}\right)$$
 ### Oil Side Received Thermal Duty was calculated using the equation:
-$$Q_{\text{oil}} = \dot{m}_{\text{oil}} \, C_{p,\text{oil}} \, \left(T_{\text{oil,Out}} - T_{\text{oil,In}}\right)$$
+$$Q_{\text{oil}} = \dot{m}_{\text{oil}} \times C_{p,\text{oil}} \times \left(T_{\text{oil,Out}} - T_{\text{oil,In}}\right)$$
 
 ### Variables
 - $Q_{\text{gas}}, Q_{\text{oil}}$: Heat transfer rate for gas and oil

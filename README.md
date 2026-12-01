@@ -57,10 +57,23 @@ The model combines Weierman/ESCOA serrated fin correlations on the gas side with
 | Exhaust Gas Exit Temperature (°C) | 176,051 | 183 | 3,947 |
 | Oil Return Temperature (°C) | 166,731 | 167 | 0,161 |
 
+## Gas Released and Oil Reieved Thermal Duties comparison Against Vendor Design Data
+### Gas Side Released Thermal Duty was calculated using the equation:
+$$Q_{\text{gas}} = \dot{m}_{\text{gas}} \, C_{p,\text{gas}} \, \left(T_{\text{gas,In}} - T_{\text{gas,Out}}\right)$$
+### Oil Side Received Thermal Duty was calculated using the equation:
+$$Q_{\text{oil}} = \dot{m}_{\text{oil}} \, C_{p,\text{oil}} \, \left(T_{\text{oil,Out}} - T_{\text{oil,In}}\right)$$
+
+### Variables
+- $Q_{\text{gas}}, Q_{\text{oil}}$: Heat transfer rate for gas and oil
+- $\dot{m}_{\text{gas}}, \dot{m}_{\text{oil}}$: Mass flow rate for gas and oil
+- $C_{p,\text{gas}}, C_{p,\text{oil}}$: Specific heat capacity at constant pressure for gas and oil
+- $T_{\text{gas,In}}, T_{\text{gas,Out}}$: Gas inlet and outlet temperatures
+- $T_{\text{oil,In}}, T_{\text{oil,Out}}$: Oil inlet and outlet temperatures
+
 | Parameter | Model | Vendor design | Deviation (%) |
 |---|---|---|---|
 | Exhaust Gas Released Thermal Duty (MW) | 12,43623035 | 12.5 | 0,5101 |
-| Thermal Oil Recieved Thermal Duty (MW) | 12,43632836 | 12.5 | 0,5093 |
+| Thermal Oil Received Thermal Duty (MW) | 12,43632836 | 12.5 | 0,5093 |
 
 
 **Model result:** overall thermal efficiency η<sub>Th</sub> = 72,284 %.

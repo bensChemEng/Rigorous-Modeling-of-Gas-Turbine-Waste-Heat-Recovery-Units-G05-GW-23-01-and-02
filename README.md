@@ -58,7 +58,7 @@ The model combines Weierman/ESCOA serrated fin correlations on the gas side with
 | Exhaust Gas Exit Temperature (°C) | 176,051 | 183 | 3,947 |
 | Oil Return Temperature (°C) | 166,731 | 167 | 0,161 |
 
-## Gas Released and Oil Reieved Thermal Duties comparison Against Vendor Design Data
+## Gas Released and Oil Received Thermal Duties comparison Against Vendor Design Data
 ### Gas Side Released Thermal Duty was calculated using the equation:
 $$Q_{\text{gas}} = \dot{m}_{\text{gas}} \times C_{p,\text{gas}} \times \left(T_{\text{gas,In}} - T_{\text{gas,Out}}\right)$$
 ### Oil Side Received Thermal Duty was calculated using the equation:

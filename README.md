@@ -57,6 +57,12 @@ The model combines Weierman/ESCOA serrated fin correlations on the gas side with
 | Exhaust Gas Exit Temperature (°C) | 176,051 | 183 | 3,947 |
 | Oil Return Temperature (°C) | 166,731 | 167 | 0,161 |
 
+| Parameter | Model | Vendor design | Deviation (%) |
+|---|---|---|---|
+| Exhaust Gas Released Thermal Duty (MW) | 12,43623035 | 12.5 | 0,5101 |
+| Thermal Oil Recieved Thermal Duty (MW) | 12,43632836 | 12.5 | 0,5093 |
+
+
 **Model result:** overall thermal efficiency η<sub>Th</sub> = 72,284 %.
 
 ## Results

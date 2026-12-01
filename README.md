@@ -31,7 +31,7 @@ The model combines Weierman/ESCOA serrated fin correlations on the gas side with
 
 ## Process Context
 - **Heat source:** exhaust gases of the booster gas compressor turbines.
-- **Heated fluid:** TORADA TC 32 thermal oil, flowing inside the tubes.
+- **Heated fluid:** TORADA TC 32 (Therminol 55®) thermal oil, flowing inside the tubes.
 - **Destination:** convection section of the fired heater 480-FA-41-01, then the AGRU amine regenerator reboilers.
 
 ## Model Description

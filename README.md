@@ -25,7 +25,7 @@
 - [Notes](#notes)
 
 ## Overview
-First-principles ε-NTU thermal model of a 16-row industrial Waste Heat Recovery Unit (WHRU). The unit uses the exhaust gases of the booster gas compressor turbines to heat TORADA TC 32 thermal oil, which feeds the convection section of the 480-FA-41-01 vertical cylindrical hot oil heating fired heater supplying the Acid Gas Removal Unit (AGRU) regenerator column reboilers.
+First-principles ε-NTU thermal model of a 16-row industrial Waste Heat Recovery Unit (WHRU). The unit uses the exhaust gases of the booster gas compressor turbines to heat TORADA TC 32 (Therminol 55®) thermal oil, which feeds the convection section of the 480-FA-41-01 vertical cylindrical hot oil heating fired heater supplying the Acid Gas Removal Unit (AGRU) regenerator column reboilers.
 
 The model combines Weierman/ESCOA serrated fin correlations on the gas side with Gnielinski internal film coefficients on the oil side, and was used to audit the heat transfer behavior of the unit against vendor design data.
 

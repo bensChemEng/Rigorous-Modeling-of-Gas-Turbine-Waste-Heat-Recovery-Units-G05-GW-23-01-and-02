@@ -18,7 +18,7 @@
   - [1 - Gas Side](#gas-side)
   - [2 - Oil Side](#oil-side)
   - [3 - Thermal Model](#thermal-model)
-- [Validation Against Vendor Design Data](#-Validation-Against-Vendor-Design-Data)
+- [Validation Against Vendor Design Data](#Validation-Against-Vendor-Design-Data)
 - [Gas Released and Oil Reieved Thermal Duties comparison Against Vendor Design Data](#gas-released-and-oil-reieved-thermal-duties-comparison-against-vendor-design-data)
 - [Results](#results)
 - [Tools](#tools)

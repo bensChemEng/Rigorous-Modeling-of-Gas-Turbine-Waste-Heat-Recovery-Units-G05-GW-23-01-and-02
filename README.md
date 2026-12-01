@@ -53,10 +53,11 @@ The model combines Weierman/ESCOA serrated fin correlations on the gas side with
 | Parameter | Model | Vendor design | Deviation (%) |
 |---|---|---|---|
 | Overall Finned (Extended) Area (m²) | 3241.75 | 3240 | 0.05 |
-| Total Thermal Duty (MW) | 12.68 | 12.5 | 1.45 |
-| Oil Return Temperature (°C) | 167.67 | 167 | 0.4 |
+| Total Thermal Duty (MW) | 12,436 | 12.5 | 0,512 |
+| Exhaust Gas Exit Temperature (°C) | 176,051 | 183 | 3,947 |
+| Oil Return Temperature (°C) | 166,731 | 167 | 0,161 |
 
-**Model result:** overall thermal efficiency η<sub>Th</sub> = 77.2 %.
+**Model result:** overall thermal efficiency η<sub>Th</sub> = 72,284 %.
 
 ## Results
 
@@ -72,7 +73,7 @@ The model combines Weierman/ESCOA serrated fin correlations on the gas side with
   <em>Figure 3: Cumulative row-by-row η<sub>Th</sub> thermal efficiency for the UA split and linear temperature profile cases.</em>
 </p>
 
-The plot in Figure 3 shows how the cumulative thermal efficiency builds up over each row until it reaches the overall thermal efficiency of η<sub>Th</sub> = 77.2 %.
+The plot in Figure 3 shows how the cumulative thermal efficiency builds up over each row until it reaches the overall thermal efficiency of η<sub>Th</sub> = 72,284 %.
 
 ## Tools
 Microsoft Excel (Calculations), OriginLab (Plots)

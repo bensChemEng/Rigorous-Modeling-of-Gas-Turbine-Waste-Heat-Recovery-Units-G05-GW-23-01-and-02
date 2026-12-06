@@ -97,6 +97,7 @@ The plot in Figure 3 shows how the cumulative thermal efficiency builds up over 
 
 ## Tools
 Microsoft Excel: Model Calculations
+
 Veusz: Scientific Plots
 
 ## Skils

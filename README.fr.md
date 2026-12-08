@@ -77,7 +77,7 @@ $$Q_{\text{oil}} = \dot{m}_{\text{oil}} \times C_{p,\text{oil}} \times \left(T_{
 | Charge thermique reçue par l'huile caloporteuse (MW) | 12,43632836 | 12,5 | 0,5093 |
 
 
-**Résultat du modèle :** rendement thermique global η<sub>Th</sub> = 72,284 %.
+**Résultat du modèle :** rendement thermique global **η<sub>Th</sub> = 72,284 %**.
 
 ## Résultats
 
@@ -93,7 +93,7 @@ $$Q_{\text{oil}} = \dot{m}_{\text{oil}} \times C_{p,\text{oil}} \times \left(T_{
   <em>Figure 3 : Rendement thermique η<sub>Th</sub> cumulé rangée par rangée pour les cas de répartition de UA et de profil de température linéaire.</em>
 </p>
 
-Le graphique de la figure 3 montre comment le rendement thermique cumulé se construit rangée après rangée jusqu'à atteindre le rendement thermique global η<sub>Th</sub> = 72,284 %.
+Le graphique de la figure 3 montre comment le rendement thermique cumulé se construit rangée après rangée jusqu'à atteindre le rendement thermique global **η<sub>Th</sub> = 72,284 %**.
 
 ## Outils
 Microsoft Excel : calculs du modèle

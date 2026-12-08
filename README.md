@@ -93,7 +93,7 @@ $$Q_{\text{oil}} = \dot{m}_{\text{oil}} \times C_{p,\text{oil}} \times \left(T_{
   <em>Figure 3: Cumulative row-by-row η<sub>Th</sub> thermal efficiency for the UA split and linear temperature profile cases.</em>
 </p>
 
-The plot in Figure 3 shows how the cumulative thermal efficiency builds up over each row until it reaches the overall thermal efficiency of η<sub>Th</sub> = 72,284 %.
+The plot in Figure 3 shows how the cumulative thermal efficiency builds up over each row until it reaches the overall thermal efficiency of **η<sub>Th</sub> = 72,284 %**.
 
 ## Tools
 Microsoft Excel: Model Calculations

@@ -77,7 +77,7 @@ $$Q_{\text{oil}} = \dot{m}_{\text{oil}} \times C_{p,\text{oil}} \times \left(T_{
 | Vom Wärmeträgeröl aufgenommene Wärmeleistung (MW) | 12,43632836 | 12,5 | 0,5093 |
 
 
-**Modellergebnis:** thermischer Gesamtwirkungsgrad η<sub>Th</sub> = 72,284 %.
+**Modellergebnis:** thermischer Gesamtwirkungsgrad **η<sub>Th</sub> = 72,284 %**.
 
 ## Ergebnisse
 
@@ -93,7 +93,7 @@ $$Q_{\text{oil}} = \dot{m}_{\text{oil}} \times C_{p,\text{oil}} \times \left(T_{
   <em>Abbildung 3: Kumulierter reihenweiser thermischer Wirkungsgrad η<sub>Th</sub> für die Fälle UA-Aufteilung und linearer Temperaturverlauf.</em>
 </p>
 
-Das Diagramm in Abbildung 3 zeigt, wie sich der kumulierte thermische Wirkungsgrad über die einzelnen Reihen aufbaut, bis er den thermischen Gesamtwirkungsgrad von η<sub>Th</sub> = 72,284 % erreicht.
+Das Diagramm in Abbildung 3 zeigt, wie sich der kumulierte thermische Wirkungsgrad über die einzelnen Reihen aufbaut, bis er den thermischen Gesamtwirkungsgrad von **η<sub>Th</sub> = 72,284 %** erreicht.
 
 ## Werkzeuge
 Microsoft Excel: Modellberechnungen

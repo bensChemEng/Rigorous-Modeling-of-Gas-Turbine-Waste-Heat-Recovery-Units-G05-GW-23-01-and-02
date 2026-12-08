@@ -77,7 +77,7 @@ $$Q_{\text{oil}} = \dot{m}_{\text{oil}} \times C_{p,\text{oil}} \times \left(T_{
 | Thermal Oil Received Thermal Duty (MW) | 12,43632836 | 12.5 | 0,5093 |
 
 
-**Model result:** overall thermal efficiency η<sub>Th</sub> = 72,284 %.
+**Model result:** overall thermal efficiency **η<sub>Th</sub> = 72,284 %**.
 
 ## Results
 

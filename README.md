@@ -101,7 +101,7 @@ Microsoft Excel: Model Calculations
 Veusz: Scientific Plots
 
 ## Skils
-Waste Heat Recovery Unit - Heat Exchanger Modeling and Thermal Design - Process and Thermodynamic Analysis - Natural Gas Processing
+Waste Heat Recovery Unit - Heat Exchanger Modeling and Thermal Design - Process and Thermodynamic Analysis - Natural Gas Processing - Data Validation
 
 ## Notes
 

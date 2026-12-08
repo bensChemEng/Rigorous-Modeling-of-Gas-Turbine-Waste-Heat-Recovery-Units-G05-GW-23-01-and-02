@@ -101,7 +101,7 @@ Microsoft Excel : calculs du modèle
 Veusz : graphiques scientifiques
 
 ## Compétences
-Unité de récupération de chaleur - Modélisation d'échangeurs de chaleur et conception thermique - Analyse des procédés et analyse thermodynamique - Traitement du gaz naturel
+Unité de récupération de chaleur - Modélisation d'échangeurs de chaleur et conception thermique - Analyse des procédés et analyse thermodynamique - Traitement du gaz naturel - Validation des données
 
 ## Remarques
 

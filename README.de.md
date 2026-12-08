@@ -101,7 +101,7 @@ Microsoft Excel: Modellberechnungen
 Veusz: Wissenschaftliche Diagramme
 
 ## Kompetenzen
-Abhitzerückgewinnungsanlage - Wärmeübertrager-Modellierung und thermische Auslegung - Prozess- und thermodynamische Analyse - Erdgasaufbereitung
+Abhitzerückgewinnungsanlage - Wärmeübertrager-Modellierung und thermische Auslegung - Prozess- und thermodynamische Analyse - Erdgasaufbereitung - Datenvalidierung
 
 ## Hinweise
 
